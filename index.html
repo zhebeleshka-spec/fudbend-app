@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Фудбенд</title>
+    <script src="https://telegram.org/js/telegram-web-app.js?59"></script>
+    <script>
+      (function () {
+        var tg = window.Telegram && window.Telegram.WebApp;
+        var scheme = tg && tg.platform && tg.platform !== "unknown" ? tg.colorScheme : null;
+        if (!scheme) scheme = window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", scheme);
+      })();
+    </script>
+    <style id="palette">:root,:root[data-theme="light"]{--bg:#FFF1DC;--surface:#FFFFFF;--text:#1E120C;--text-muted:#6B5446;--chili:#FF4A1C;--saffron:#F7AC32;--matcha:#9BC25B;--butter:#FFE2B0;--red:#B23A16;--line:#EAD5B8;--on-bg:var(--text);--on-surface:var(--text);--on-chili:var(--text);--on-saffron:var(--text);--on-matcha:var(--text);--on-butter:var(--text);--on-red:var(--bg);color-scheme:light}:root[data-theme="dark"]{--bg:#2A140B;--surface:#3A1E12;--text:#FFF1DC;--text-muted:#D9BFA6;--chili:#FF5A30;--saffron:#F7AC32;--matcha:#9BC25B;--butter:#5A3420;--red:#FF8A63;--line:#5A3420;--on-bg:var(--text);--on-surface:var(--text);--on-saffron:var(--bg);--on-matcha:var(--bg);--on-chili:var(--bg);--on-butter:var(--text);--on-red:var(--bg);color-scheme:dark}</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Onest:wght@400;500;700&family=Unbounded:wght@600;800&display=swap"
+    />
+    <script type="module" crossorigin src="./assets/index-YK5Pd3dP.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-to4Zarx_.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
